@@ -1,0 +1,88 @@
+    
+     nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: right;
+      gap: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      flex-direction: column;
+    }
+
+    body {
+      font-family: Calibri, sans-serif;
+      background-color: #e6eefc;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #122132;
+    }
+
+    .cuerpo_text {
+      text-align: center;
+      color: #122132;
+    }
+
+    .catalogo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 16px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #122132;
+    }
+
+    .card p {
+      color: #333;
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .card .precio {
+      font-weight: bold;
+      font-size: 16px;
+      color: #00416d;
+    }
+
+    .btn {
+      margin-top: auto;
+      padding: 10px;
+      background-color: #00416d;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 0 0 12px 12px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #062a47;
+    }
